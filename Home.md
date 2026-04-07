@@ -31,6 +31,7 @@ ResumeMatch is a Next.js application that helps users find relevant jobs by:
 9. [Scraping and Data Ingestion](./Scraping-and-Data-Ingestion.md)
 10. [Configuration and Environment](./Configuration-and-Environment.md)
 11. [Troubleshooting and Known Issues](./Troubleshooting-and-Known-Issues.md)
+12. [UML Wiki (Static, Structural, Dynamic)](./UML-Wiki.md)
 
 ---
 
