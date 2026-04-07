@@ -214,8 +214,8 @@ flowchart TB
     end
 
     subgraph Auth[Authentication Layer]
-      AU1[app/lib/auth.ts]
-      AU2[app/api/auth/[...nextauth]/route.ts]
+      AU1["app/lib/auth.ts"]
+      AU2["app/api/auth/[...nextauth]/route.ts"]
     end
 
     subgraph Data[Data Layer]
@@ -312,10 +312,3 @@ flowchart LR
 - Use the Collaboration Diagram when reviewing responsibility distribution and refactor targets.
 
 ---
-
-## Suggested Future Enhancements to This Wiki
-
-1. Add separate sequence diagrams for login and scraping ingestion.
-2. Add error/exception sequence overlays (invalid file type, empty skills, DB downtime).
-3. Add deployment diagram for environments (local, staging, production).
-4. Add security-focused misuse-case diagram (credential abuse, malformed uploads).
